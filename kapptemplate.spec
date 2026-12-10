@@ -20,7 +20,9 @@ Source0:	https://invent.kde.org/sdk/kapptemplate/-/archive/%{gitbranch}/kapptemp
 Source0:	http://download.kde.org/%{ftpdir}/release-service/%{version}/src/kapptemplate-%{version}.tar.xz
 %endif
 BuildRequires:	cmake(KF6CoreAddons)
+BuildRequires:	cmake(KF6Config)
 BuildRequires:	cmake(KF6ConfigWidgets)
+BuildRequires:	cmake(KF6IconThemes)
 BuildRequires:	cmake(KF6Completion)
 BuildRequires:	cmake(KF6Archive)
 BuildRequires:	cmake(KF6KIO)
