@@ -38,6 +38,12 @@ BuildSystem:	cmake
 BuildOption:	-DBUILD_PYTHON_BINDINGS:BOOL=OFF
 BuildOption:	-DKDE_INSTALL_USE_QT_SYS_PATHS:BOOL=ON
 
+# The template smoke test prepends the build datadir to XDG_DATA_DIRS.
+# CMake treats an unset variable as empty, which hides the Kirigami
+# templates installed under /usr/share.
+%build -p
+export XDG_DATA_DIRS="${XDG_DATA_DIRS:-/usr/local/share:/usr/share}"
+
 %rename plasma6-kapptemplate
 
 %description
